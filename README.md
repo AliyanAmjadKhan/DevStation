@@ -4,7 +4,6 @@
 
 **A local-first, agentic AI workstation: you are the Boss, a team of AI employees does the work, and nothing ships without your approval.**
 
-[![CI](https://github.com/YOUR-USERNAME/DevStation/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/DevStation/actions/workflows/ci.yml)
 ![Node](https://img.shields.io/badge/node-%E2%89%A5%2022.13-339933?logo=node.js&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-66%20passing-2ea44f)
 ![Coverage](https://img.shields.io/badge/coverage-91%25%20lines-2ea44f)
@@ -263,6 +262,6 @@ Details: `docs/GIT_WORKFLOW.md` · design notes: `docs/DESIGN.md` · older engin
 
 ## Author and course context
 
-Designed and built by **Aliyan Khan** (Roll No. 032) as a semester project at the **Department of Software Engineering, NASTP Institute of Information Technology (NIIT), Lahore**, for the courses **Software Construction and Development (SCD)** and **Software Quality Engineering (SQE)**.
+Designed and built by **Aliyan Khan** as a semester project
 
 Academic project. No open-source license has been applied yet; add a `LICENSE` file before publishing it for reuse.
