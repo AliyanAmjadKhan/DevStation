@@ -33,7 +33,7 @@
 - [Project status and roadmap](#project-status-and-roadmap)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
-- [Team and course context](#team-and-course-context)
+- [Author and course context](#author-and-course-context)
 
 ---
 
@@ -279,18 +279,12 @@ The script parses every source file (acorn) and records modules, dependencies an
 1. Create a branch: `feature/<topic>`, `fix/<topic>` or `refactor/<topic>`.
 2. Make small commits (`feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `ci:`).
 3. Run `npm run ci` locally.
-4. Open a pull request using the template; another member reviews it and uses the secure-review checklist.
+4. Open a pull request using the template; a reviewer checks it with the secure-review checklist.
 
 Details: [`docs/GIT_WORKFLOW.md`](docs/GIT_WORKFLOW.md) · design notes: [`docs/DESIGN.md`](docs/DESIGN.md) · older engineering notes: [`docs/ENGINEERING_NOTES.md`](docs/ENGINEERING_NOTES.md).
 
-## Team and course context
+## Author and course context
 
-Semester project of the **Department of Software Engineering, NASTP Institute of Information Technology (NIIT), Lahore**, for the courses **Software Construction and Development (SCD)** and **Software Quality Engineering (SQE)**.
-
-| Member | Roll No. |
-|---|---|
-| Aliyan Khan | 032 |
-| Farwa | 038 |
-| Fatima | ________ |
+Designed and built by **Aliyan Khan** (Roll No. 032) as a semester project at the **Department of Software Engineering, NASTP Institute of Information Technology (NIIT), Lahore**, for the courses **Software Construction and Development (SCD)** and **Software Quality Engineering (SQE)**.
 
 Academic project. No open-source license has been applied yet; add a `LICENSE` file before publishing it for reuse.
