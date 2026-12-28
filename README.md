@@ -12,8 +12,6 @@
 ![Local AI](https://img.shields.io/badge/AI-100%25%20local%20(Ollama)-0e7c86)
 ![Offline](https://img.shields.io/badge/works-offline-0e7c86)
 
-<img src="docs/screenshots/13-dashboard.png" alt="DevStation dashboard" width="900">
-
 </div>
 
 ---
@@ -22,7 +20,6 @@
 - [What is DevStation?](#what-is-devstation)
 - [Features](#features)
 - [How it works](#how-it-works)
-- [Screenshots](#screenshots)
 - [Quick start](#quick-start)
 - [Configuration](#configuration)
 - [Architecture](#architecture)
@@ -86,25 +83,6 @@ stateDiagram-v2
 ```
 
 > **Honest note.** Stage 1 and the Quick Build part of Stage 4 do real AI work. The other stages already have their state machine, database rules and approval gates, but their AI work is on the [roadmap](#project-status-and-roadmap). The **Pipelines** page is a visual model of the planned workflow; it does not run real Git, build or deployment commands.
-
-## Screenshots
-
-<table>
-  <tr>
-    <td><img src="docs/screenshots/05-requirements.png" alt="Requirements chat and document"><br><sub><b>Requirements:</b> chat with Faryal and the structured document</sub></td>
-    <td><img src="docs/screenshots/07-approvals.png" alt="Boss approval center"><br><sub><b>Approvals:</b> only the Boss can decide</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/10-build-preview.png" alt="Quick Build preview"><br><sub><b>Quick Build:</b> the website in a sandboxed preview</sub></td>
-    <td><img src="docs/screenshots/17-office.png" alt="3D virtual office"><br><sub><b>Virtual Office:</b> 3D office driven by real task status</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/02-models.png" alt="Model manager"><br><sub><b>Model Manager:</b> connect Ollama and pick a model</sub></td>
-    <td><img src="docs/screenshots/21-light-dashboard.png" alt="Light theme"><br><sub><b>Themes:</b> dark by default, light on request</sub></td>
-  </tr>
-</table>
-
-<sub>Screenshots were taken against a scripted stand-in for Ollama so that they are reproducible; with a real model the wording of the AI replies will differ.</sub>
 
 ## Quick start
 
@@ -199,7 +177,7 @@ DevStation/
 ├── tests/             66 automated tests
 ├── scripts/           Build check used by CI
 ├── tools/design-recovery/   Recovers the dependency and call graphs from the code
-├── docs/              Design notes, Git workflow, secure review, screenshots
+├── docs/              Design notes, Git workflow, secure review checklist
 └── .github/           CI workflow and pull-request template
 ```
 
@@ -214,7 +192,7 @@ DevStation/
 - **Untrusted AI output**: generated websites are served with `sandbox; default-src 'none'` and shown in `<iframe sandbox="allow-scripts">` (no cookies, no network, no access to the app).
 - **Dependencies**: two runtime packages (Express, Three.js); `npm audit` reports 0 vulnerabilities and CodeQL runs in CI.
 
-See [`docs/SECURE_CODE_REVIEW.md`](docs/SECURE_CODE_REVIEW.md) for the review checklist, including two open observations (secure cookie default and an in-memory rate limiter) to fix before exposing the app on a network.
+See `docs/SECURE_CODE_REVIEW.md` for the review checklist, including two open observations (secure cookie default and an in-memory rate limiter) to fix before exposing the app on a network.
 
 ## Testing and quality
 
@@ -238,9 +216,9 @@ The tests start the real server with a temporary database and a scripted Ollama,
 
 ## CI/CD
 
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push and pull request:
+`.github/workflows/ci.yml` runs on every push and pull request:
 
-`checkout` → `npm ci` → **build check** → **ESLint** → **tests + coverage** → **npm audit** (fails on high/critical), plus a parallel **CodeQL** security scan. Branches, reviews and the pull-request rules are in [`docs/GIT_WORKFLOW.md`](docs/GIT_WORKFLOW.md).
+`checkout` → `npm ci` → **build check** → **ESLint** → **tests + coverage** → **npm audit** (fails on high/critical), plus a parallel **CodeQL** security scan. Branches, reviews and the pull-request rules are in `docs/GIT_WORKFLOW.md`.
 
 ## Design recovery tool
 
@@ -281,7 +259,7 @@ The script parses every source file (acorn) and records modules, dependencies an
 3. Run `npm run ci` locally.
 4. Open a pull request using the template; a reviewer checks it with the secure-review checklist.
 
-Details: [`docs/GIT_WORKFLOW.md`](docs/GIT_WORKFLOW.md) · design notes: [`docs/DESIGN.md`](docs/DESIGN.md) · older engineering notes: [`docs/ENGINEERING_NOTES.md`](docs/ENGINEERING_NOTES.md).
+Details: `docs/GIT_WORKFLOW.md` · design notes: `docs/DESIGN.md` · older engineering notes: `docs/ENGINEERING_NOTES.md`.
 
 ## Author and course context
 
